@@ -1,0 +1,7 @@
+@LavaenTavern_HostAddress = http://localhost:5272
+
+GET {{LavaenTavern_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
